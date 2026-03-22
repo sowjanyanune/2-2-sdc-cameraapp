@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="0"
+        android:translateY="0">
+        <!-- Shutter Button -->
+        <path
+            android:fillColor="#333333"
+            android:pathData="M26,30h10v5h-10z" />
+
+        <!-- Camera Body Hump -->
+        <path
+            android:fillColor="#333333"
+            android:pathData="M40,35 L45,28 C45,28 47,26 50,26 L58,26 C61,26 63,28 63,28 L68,35 Z" />
+
+        <!-- Main Camera Body -->
+        <path
+            android:fillColor="#333333"
+            android:pathData="M22,35h64c2.2,0 4,1.8 4,4v38c0,2.2 -1.8,4 -4,4h-64c-2.2,0 -4,-1.8 -4,-4v-38c0,-2.2 1.8,-4 4,-4z" />
+
+        <!-- Horizontal Lines -->
+        <path
+            android:fillColor="#555555"
+            android:pathData="M20,42h68v1h-68zM20,72h68v1h-68z" />
+
+        <!-- Lens Outer Ring -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M54,57m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"
+            android:strokeColor="#CCCCCC"
+            android:strokeWidth="3" />
+
+        <!-- Lens Inner -->
+        <path
+            android:fillColor="#222222"
+            android:pathData="M54,57m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+
+        <!-- Indicator Light (Yellow Dot) -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M68,48m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    </group>
+</vector>
